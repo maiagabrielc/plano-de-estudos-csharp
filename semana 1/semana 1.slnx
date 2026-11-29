@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="entradaSaida/entradaSaida.csproj" Id="ac034e2b-6e4e-4abb-94a3-3f15068ef43e" />
+  <Project Path="helloWorld/helloWorld.csproj" />
+  <Project Path="milestone1/contadorContas.csproj" Id="4628fa90-0253-4302-ae50-4bfb9b0abb44" />
+  <Project Path="operadores/operadores.csproj" Id="7bb24951-e24a-4406-adfb-0ad1719e5178" />
+  <Project Path="variaveisTipos/variaveisTipos.csproj" Id="008d51ab-41a5-41c1-965f-d715a2e3f68b" />
+</Solution>
