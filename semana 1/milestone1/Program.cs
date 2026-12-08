@@ -8,10 +8,16 @@ const int alturaPlaca = 29;
 int totalPlacas;
 
 Console.Write("qual a largura em contas? ");
-larguraContas = int.Parse(Console.ReadLine());
+while (!int.TryParse(Console.ReadLine(), out larguraContas) || larguraContas <= 0)
+{
+        Console.Write("digite uma largura válida:");
+}
 
 Console.Write("qual a altura em contas? ");
-alturaContas = int.Parse(Console.ReadLine());
+while (!int.TryParse(Console.ReadLine(), out alturaContas ) || alturaContas <= 0)
+{
+    Console.Write("digite uma altura válida:");
+}
 
 totalContas = larguraContas * alturaContas;
 
