@@ -1,6 +1,7 @@
 ﻿int opcaoMenu;
 int larguraEmContas;
 int alturaEmContas;
+string conta = "o";
 do
 {
     Console.WriteLine("1 - Calcular contas de uma placa\r\n2 - Ver a regra de medida\r\n0 - Sair");
@@ -13,14 +14,23 @@ do
         case 1:
             do {
                 Console.Write("Largura: ");
-            } while (!int.TryParse(Console.ReadLine(), out larguraEmContas));
+            } while (!int.TryParse(Console.ReadLine(), out larguraEmContas) || larguraEmContas <= 0);
 
             do
             {
                 Console.Write("Altura: ");
             }
-            while (!int.TryParse(Console.ReadLine(), out alturaEmContas));
-            Console.WriteLine($"o total em contas é {larguraEmContas * alturaEmContas}");
+            while (!int.TryParse(Console.ReadLine(), out alturaEmContas) || alturaEmContas <= 0);
+            Console.WriteLine($"\nO total em contas é {larguraEmContas * alturaEmContas}\n");
+            for (int coluna = 0; coluna < alturaEmContas; coluna++)
+            {
+                for (int fileira = 0; fileira < larguraEmContas; fileira++)
+                {
+                    Console.Write(conta);
+                }
+                Console.WriteLine();
+            }
+            Console.WriteLine("");
             break;
         case 2:
             Console.WriteLine("Largura e altura precisam ser maiores que zero.");
