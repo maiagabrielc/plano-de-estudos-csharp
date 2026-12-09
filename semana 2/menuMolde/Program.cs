@@ -22,9 +22,9 @@ do
             }
             while (!int.TryParse(Console.ReadLine(), out alturaEmContas) || alturaEmContas <= 0);
             Console.WriteLine($"\nO total em contas é {larguraEmContas * alturaEmContas}\n");
-            for (int coluna = 0; coluna < alturaEmContas; coluna++)
+            for (int fileira = 0; fileira < alturaEmContas; fileira++)
             {
-                for (int fileira = 0; fileira < larguraEmContas; fileira++)
+                for (int coluna = 0; coluna < larguraEmContas; coluna++)
                 {
                     Console.Write(conta);
                 }
